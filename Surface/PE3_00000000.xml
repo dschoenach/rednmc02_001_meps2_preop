@@ -1,0 +1,3416 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="style.xsl"?>
+<STAT>
+<TAG>ALL</TAG>
+<VAR>3h Precipitation</VAR>
+<UNIT>mm/3h</UNIT>
+<PERIOD>20250702-20250801</PERIOD>
+ <STATION>
+ <MEAN_OBS>  0.383495152     </MEAN_OBS>
+ <STDV_OBS>  0.518364847     </STDV_OBS>
+ <EXP>
+ <ID>       10224 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         206 </NUM>
+ <MEAN>  0.139870882     </MEAN>
+ <STDV>  -1.06373827E-05 </STDV>
+ <BIAS>   1.35315442     </BIAS>
+ <RMSE>  0.285958260     </RMSE>
+ <CORR>  -1.10614155E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10224 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         206 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.33013988     </BIAS>
+ <RMSE>  0.314345270     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.207407385     </MEAN_OBS>
+ <STDV_OBS>  0.928366005     </STDV_OBS>
+ <EXP>
+ <ID>       10381 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.209038213     </MEAN>
+ <STDV>  -1.06358166E-05 </STDV>
+ <BIAS>  0.875377834     </BIAS>
+ <RMSE>  0.442411274     </RMSE>
+ <CORR>  -1.06365769E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10381 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.956398010     </BIAS>
+ <RMSE>  0.393671066     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.321759224     </MEAN_OBS>
+ <STDV_OBS>   1.11398876     </STDV_OBS>
+ <EXP>
+ <ID>        6104 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.299668819     </MEAN>
+ <STDV>  -1.06358984E-05 </STDV>
+ <BIAS>  0.872982383     </BIAS>
+ <RMSE>  0.412615299     </RMSE>
+ <CORR>  -1.10207766E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6104 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.03247035     </BIAS>
+ <RMSE>  0.446616828     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.312962890     </MEAN_OBS>
+ <STDV_OBS>   1.14908898     </STDV_OBS>
+ <EXP>
+ <ID>        6019 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.370569557     </MEAN>
+ <STDV>  -1.06358011E-05 </STDV>
+ <BIAS>   1.18516147     </BIAS>
+ <RMSE>  0.329878747     </RMSE>
+ <CORR>  -1.10178516E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6019 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.19083953     </BIAS>
+ <RMSE>  0.325433820     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.323557675     </MEAN_OBS>
+ <STDV_OBS>   1.16763008     </STDV_OBS>
+ <EXP>
+ <ID>        6031 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         208 </NUM>
+ <MEAN>  0.382577777     </MEAN>
+ <STDV>  -1.06374755E-05 </STDV>
+ <BIAS>   1.05809188     </BIAS>
+ <RMSE>  0.549535751     </RMSE>
+ <CORR>  -1.06697653E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6031 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         208 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.02084088     </BIAS>
+ <RMSE>  0.538994908     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.264251143     </MEAN_OBS>
+ <STDV_OBS>  0.818762362     </STDV_OBS>
+ <EXP>
+ <ID>        6041 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         207 </NUM>
+ <MEAN>  0.218396232     </MEAN>
+ <STDV>  -1.06373818E-05 </STDV>
+ <BIAS>   1.23602867     </BIAS>
+ <RMSE>  0.455413222     </RMSE>
+ <CORR>  -1.06697071E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6041 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         207 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.25151265     </BIAS>
+ <RMSE>  0.440896243     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.168981478     </MEAN_OBS>
+ <STDV_OBS>  0.697026193     </STDV_OBS>
+ <EXP>
+ <ID>        6051 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.253192365     </MEAN>
+ <STDV>  -1.06358166E-05 </STDV>
+ <BIAS>  0.595246971     </BIAS>
+ <RMSE>  0.534914196     </RMSE>
+ <CORR>  -1.06365769E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6051 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.574824333     </BIAS>
+ <RMSE>  0.563245356     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.148557693     </MEAN_OBS>
+ <STDV_OBS>  0.906763375     </STDV_OBS>
+ <EXP>
+ <ID>        6058 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         208 </NUM>
+ <MEAN>  0.220872179     </MEAN>
+ <STDV>  -1.44659775E-19 </STDV>
+ <BIAS>  0.867646456     </BIAS>
+ <RMSE>  0.225480869     </RMSE>
+ <CORR>  -1.06372563E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6058 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         208 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.996475279     </BIAS>
+ <RMSE>  0.183457792     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.260576963     </MEAN_OBS>
+ <STDV_OBS>  0.895686746     </STDV_OBS>
+ <EXP>
+ <ID>        6065 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         208 </NUM>
+ <MEAN>  0.262375563     </MEAN>
+ <STDV>  -1.06374600E-05 </STDV>
+ <BIAS>  0.936054587     </BIAS>
+ <RMSE>  0.359015733     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6065 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         208 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.994672596     </BIAS>
+ <RMSE>  0.324842453     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.258048683     </MEAN_OBS>
+ <STDV_OBS>   1.53591287     </STDV_OBS>
+ <EXP>
+ <ID>        6068 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         205 </NUM>
+ <MEAN>  0.339674115     </MEAN>
+ <STDV>  -1.44659775E-19 </STDV>
+ <BIAS>   1.82720244     </BIAS>
+ <RMSE>   6.91824108E-02 </RMSE>
+ <CORR>  -1.06697653E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6068 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         205 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.62388563     </BIAS>
+ <RMSE>   7.93880150E-02 </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.213461593     </MEAN_OBS>
+ <STDV_OBS>   1.07346010     </STDV_OBS>
+ <EXP>
+ <ID>        6072 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         208 </NUM>
+ <MEAN>  0.295922726     </MEAN>
+ <STDV>  -1.06358984E-05 </STDV>
+ <BIAS>   1.17163527     </BIAS>
+ <RMSE>  0.475454062     </RMSE>
+ <CORR>  -1.10207766E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6072 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         208 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.934580207     </BIAS>
+ <RMSE>  0.497955650     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.227314785     </MEAN_OBS>
+ <STDV_OBS>   1.55548954     </STDV_OBS>
+ <EXP>
+ <ID>        6074 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.357868731     </MEAN>
+ <STDV>  -1.44657617E-19 </STDV>
+ <BIAS>   1.36537969     </BIAS>
+ <RMSE>  0.216766194     </RMSE>
+ <CORR>  -1.06697071E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6074 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.57159352     </BIAS>
+ <RMSE>  0.235408068     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.419444561     </MEAN_OBS>
+ <STDV_OBS>   2.04384780     </STDV_OBS>
+ <EXP>
+ <ID>        6079 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.557680190     </MEAN>
+ <STDV>  -1.06358011E-05 </STDV>
+ <BIAS>   1.70951378     </BIAS>
+ <RMSE>  0.411819935     </RMSE>
+ <CORR>  -1.10178516E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6079 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.98729289     </BIAS>
+ <RMSE>  0.347283602     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.508530974     </MEAN_OBS>
+ <STDV_OBS>   1.72365487     </STDV_OBS>
+ <EXP>
+ <ID>        6082 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         211 </NUM>
+ <MEAN>  0.313759625     </MEAN>
+ <STDV>  -1.44657630E-19 </STDV>
+ <BIAS>   2.22715449     </BIAS>
+ <RMSE>   3.52973677E-02 </RMSE>
+ <CORR>  -1.10614155E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6082 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         211 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   2.38453126     </BIAS>
+ <RMSE>   3.32228802E-02 </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.437499940     </MEAN_OBS>
+ <STDV_OBS>  0.986708701     </STDV_OBS>
+ <EXP>
+ <ID>        6102 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         200 </NUM>
+ <MEAN>  0.277578831     </MEAN>
+ <STDV>  -1.44659556E-19 </STDV>
+ <BIAS>   1.23775208     </BIAS>
+ <RMSE>  0.379473060     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6102 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         200 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.34338200     </BIAS>
+ <RMSE>  0.321360081     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.530097067     </MEAN_OBS>
+ <STDV_OBS>   1.12590480     </STDV_OBS>
+ <EXP>
+ <ID>        6109 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         206 </NUM>
+ <MEAN>  0.345570624     </MEAN>
+ <STDV>  -1.06358166E-05 </STDV>
+ <BIAS>   1.70706022     </BIAS>
+ <RMSE>  0.248788446     </RMSE>
+ <CORR>  -1.06365769E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6109 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         206 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.55272233     </BIAS>
+ <RMSE>  0.419698834     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.349074125     </MEAN_OBS>
+ <STDV_OBS>  0.996828377     </STDV_OBS>
+ <EXP>
+ <ID>        6110 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.275172949     </MEAN>
+ <STDV>  -1.06373827E-05 </STDV>
+ <BIAS>  0.944977283     </BIAS>
+ <RMSE>  0.417985111     </RMSE>
+ <CORR>  -1.10614155E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6110 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.962179124     </BIAS>
+ <RMSE>  0.506046116     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.297560990     </MEAN_OBS>
+ <STDV_OBS>  0.576328993     </STDV_OBS>
+ <EXP>
+ <ID>        6119 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         205 </NUM>
+ <MEAN>  0.140557855     </MEAN>
+ <STDV>  -1.06358975E-05 </STDV>
+ <BIAS>   1.23168778     </BIAS>
+ <RMSE>  0.466338873     </RMSE>
+ <CORR>  -1.06365187E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6119 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         205 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.28435147     </BIAS>
+ <RMSE>  0.352729887     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.272815526     </MEAN_OBS>
+ <STDV_OBS>  0.582305551     </STDV_OBS>
+ <EXP>
+ <ID>        6126 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         206 </NUM>
+ <MEAN>  0.145649642     </MEAN>
+ <STDV>  -1.06358984E-05 </STDV>
+ <BIAS>   1.05085933     </BIAS>
+ <RMSE>  0.359394878     </RMSE>
+ <CORR>  -1.10207766E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6126 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         206 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.960670233     </BIAS>
+ <RMSE>  0.393604308     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.479629636     </MEAN_OBS>
+ <STDV_OBS>  0.481297135     </STDV_OBS>
+ <EXP>
+ <ID>        6135 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.151394874     </MEAN>
+ <STDV>  -1.06374755E-05 </STDV>
+ <BIAS>   1.27938616     </BIAS>
+ <RMSE>  0.532814980     </RMSE>
+ <CORR>  -1.06372563E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6135 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.31754899     </BIAS>
+ <RMSE>  0.488011032     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.354368925     </MEAN_OBS>
+ <STDV_OBS>  0.475418866     </STDV_OBS>
+ <EXP>
+ <ID>        6136 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         206 </NUM>
+ <MEAN>  0.145361036     </MEAN>
+ <STDV>  -1.44657617E-19 </STDV>
+ <BIAS>   1.26974225     </BIAS>
+ <RMSE>  0.428877503     </RMSE>
+ <CORR>  -1.06697071E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6136 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         206 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.22323680     </BIAS>
+ <RMSE>  0.527664840     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.261111081     </MEAN_OBS>
+ <STDV_OBS>  0.521087110     </STDV_OBS>
+ <EXP>
+ <ID>        6138 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.123720370     </MEAN>
+ <STDV>  -1.06358011E-05 </STDV>
+ <BIAS>  0.702215254     </BIAS>
+ <RMSE>  0.721130967     </RMSE>
+ <CORR>  -1.10178516E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6138 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.821815252     </BIAS>
+ <RMSE>  0.547368705     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.535981297     </MEAN_OBS>
+ <STDV_OBS>  0.882882655     </STDV_OBS>
+ <EXP>
+ <ID>        6141 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         214 </NUM>
+ <MEAN>  0.207943290     </MEAN>
+ <STDV>  -1.06374755E-05 </STDV>
+ <BIAS>   1.60387158     </BIAS>
+ <RMSE>  0.274593204     </RMSE>
+ <CORR>  -1.06697653E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6141 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         214 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.60142875     </BIAS>
+ <RMSE>  0.319269836     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   9.22330171E-02 </MEAN_OBS>
+ <STDV_OBS>  0.710911214     </STDV_OBS>
+ <EXP>
+ <ID>        6147 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         206 </NUM>
+ <MEAN>  0.152059868     </MEAN>
+ <STDV>  -1.44657630E-19 </STDV>
+ <BIAS>   1.04799342     </BIAS>
+ <RMSE>  0.196164116     </RMSE>
+ <CORR>  -1.10614155E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6147 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         206 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.690258503     </BIAS>
+ <RMSE>  0.269265026     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   6.95238262E-02 </MEAN_OBS>
+ <STDV_OBS>  0.804367661     </STDV_OBS>
+ <EXP>
+ <ID>        6149 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         210 </NUM>
+ <MEAN>  0.150144279     </MEAN>
+ <STDV>  -1.06358166E-05 </STDV>
+ <BIAS>  0.804392815     </BIAS>
+ <RMSE>  0.337119341     </RMSE>
+ <CORR>  -1.06708903E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6149 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         210 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.813815534     </BIAS>
+ <RMSE>  0.111364342     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.417961091     </MEAN_OBS>
+ <STDV_OBS>  0.695271850     </STDV_OBS>
+ <EXP>
+ <ID>        6156 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         206 </NUM>
+ <MEAN>  0.212354645     </MEAN>
+ <STDV>  -1.44659556E-19 </STDV>
+ <BIAS>   1.03670180     </BIAS>
+ <RMSE>  0.399701566     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6156 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         206 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.13802338     </BIAS>
+ <RMSE>  0.284565359     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.166666642     </MEAN_OBS>
+ <STDV_OBS>  0.972351015     </STDV_OBS>
+ <EXP>
+ <ID>        6159 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         201 </NUM>
+ <MEAN>  0.245355442     </MEAN>
+ <STDV>  -1.06358166E-05 </STDV>
+ <BIAS>  0.633484125     </BIAS>
+ <RMSE>  0.615491688     </RMSE>
+ <CORR>  -1.06365769E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6159 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         201 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.795841455     </BIAS>
+ <RMSE>  0.576182902     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.215865344     </MEAN_OBS>
+ <STDV_OBS>  0.684082747     </STDV_OBS>
+ <EXP>
+ <ID>        6169 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         208 </NUM>
+ <MEAN>  0.225886777     </MEAN>
+ <STDV>  -1.44659775E-19 </STDV>
+ <BIAS>  0.820571721     </BIAS>
+ <RMSE>  0.437307239     </RMSE>
+ <CORR>  -1.06372563E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6169 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         208 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.702691853     </BIAS>
+ <RMSE>  0.439839423     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.196244150     </MEAN_OBS>
+ <STDV_OBS>  0.970325410     </STDV_OBS>
+ <EXP>
+ <ID>        6170 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         213 </NUM>
+ <MEAN>  0.234915182     </MEAN>
+ <STDV>  -1.06358975E-05 </STDV>
+ <BIAS>  0.942246437     </BIAS>
+ <RMSE>  0.540266812     </RMSE>
+ <CORR>  -1.06365187E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6170 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         213 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.12149715     </BIAS>
+ <RMSE>  0.390799433     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.336966753     </MEAN_OBS>
+ <STDV_OBS>  0.701952457     </STDV_OBS>
+ <EXP>
+ <ID>        6174 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         211 </NUM>
+ <MEAN>  0.203495577     </MEAN>
+ <STDV>  -1.06374600E-05 </STDV>
+ <BIAS>   1.38536608     </BIAS>
+ <RMSE>  0.347353339     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6174 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         211 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.23801720     </BIAS>
+ <RMSE>  0.267705321     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.424999982     </MEAN_OBS>
+ <STDV_OBS>  0.982444525     </STDV_OBS>
+ <EXP>
+ <ID>        6188 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.316889882     </MEAN>
+ <STDV>  -1.06358984E-05 </STDV>
+ <BIAS>   2.23112249     </BIAS>
+ <RMSE>  0.271090209     </RMSE>
+ <CORR>  -1.10207766E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6188 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.05051160     </BIAS>
+ <RMSE>  0.559136152     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.200526312     </MEAN_OBS>
+ <STDV_OBS>  0.603815138     </STDV_OBS>
+ <EXP>
+ <ID>        6197 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         190 </NUM>
+ <MEAN>  0.123827852     </MEAN>
+ <STDV>  -1.06374755E-05 </STDV>
+ <BIAS>   1.08892632     </BIAS>
+ <RMSE>  0.438404709     </RMSE>
+ <CORR>  -1.06372563E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6197 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         190 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.850628197     </BIAS>
+ <RMSE>  0.745357871     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.168522388     </MEAN_OBS>
+ <STDV_OBS>   2.40087557     </STDV_OBS>
+ <EXP>
+ <ID>       26422 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         467 </NUM>
+ <MEAN>  0.659825563     </MEAN>
+ <STDV>  -1.06374600E-05 </STDV>
+ <BIAS>   2.15916491     </BIAS>
+ <RMSE>  0.428259343     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26422 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         467 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   2.29158831     </BIAS>
+ <RMSE>  0.348073274     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.293589890     </MEAN_OBS>
+ <STDV_OBS>   1.65467632     </STDV_OBS>
+ <EXP>
+ <ID>       26229 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>  0.444431484     </MEAN>
+ <STDV>  -1.44659775E-19 </STDV>
+ <BIAS>   1.26619351     </BIAS>
+ <RMSE>  0.604950905     </RMSE>
+ <CORR>  -1.06697653E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26229 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.47603703     </BIAS>
+ <RMSE>  0.451736748     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.712607026     </MEAN_OBS>
+ <STDV_OBS>   1.88104045     </STDV_OBS>
+ <EXP>
+ <ID>       26346 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>  0.587796807     </MEAN>
+ <STDV>  -1.06358984E-05 </STDV>
+ <BIAS>   1.86668181     </BIAS>
+ <RMSE>  0.453552991     </RMSE>
+ <CORR>  -1.10207766E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26346 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   2.21903586     </BIAS>
+ <RMSE>  0.357031733     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.261965752     </MEAN_OBS>
+ <STDV_OBS>   1.79338670     </STDV_OBS>
+ <EXP>
+ <ID>       26429 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>  0.600609183     </MEAN>
+ <STDV>  -1.06374755E-05 </STDV>
+ <BIAS>   2.68151236     </BIAS>
+ <RMSE>  0.753578544     </RMSE>
+ <CORR>  -1.06372563E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26429 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.37210619     </BIAS>
+ <RMSE>  0.659087121     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.861752212     </MEAN_OBS>
+ <STDV_OBS>   2.97937655     </STDV_OBS>
+ <EXP>
+ <ID>       26544 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>  0.769987047     </MEAN>
+ <STDV>  -1.44657617E-19 </STDV>
+ <BIAS>   2.30822992     </BIAS>
+ <RMSE>  0.560528040     </RMSE>
+ <CORR>  -1.06697071E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26544 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   2.42778206     </BIAS>
+ <RMSE>  0.641591609     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.146581158     </MEAN_OBS>
+ <STDV_OBS>   2.59458375     </STDV_OBS>
+ <EXP>
+ <ID>       26424 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>  0.678336143     </MEAN>
+ <STDV>  -1.06358011E-05 </STDV>
+ <BIAS>   1.21541142     </BIAS>
+ <RMSE>  0.676405430     </RMSE>
+ <CORR>  -1.10178516E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26424 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   2.34226036     </BIAS>
+ <RMSE>  0.529407442     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.775641143     </MEAN_OBS>
+ <STDV_OBS>   1.42741942     </STDV_OBS>
+ <EXP>
+ <ID>       26348 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>  0.434067011     </MEAN>
+ <STDV>  -1.06374755E-05 </STDV>
+ <BIAS>   1.97484815     </BIAS>
+ <RMSE>  0.405368745     </RMSE>
+ <CORR>  -1.06697653E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26348 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   2.08837032     </BIAS>
+ <RMSE>  0.373243928     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.152564034     </MEAN_OBS>
+ <STDV_OBS>   1.72013462     </STDV_OBS>
+ <EXP>
+ <ID>       26425 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>  0.602219224     </MEAN>
+ <STDV>  -1.44657630E-19 </STDV>
+ <BIAS>   2.77992487     </BIAS>
+ <RMSE>  0.559276700     </RMSE>
+ <CORR>  -1.10614155E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26425 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.51789391     </BIAS>
+ <RMSE>  0.595198214     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.435897410     </MEAN_OBS>
+ <STDV_OBS>   1.84880912     </STDV_OBS>
+ <EXP>
+ <ID>       26313 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>  0.511369169     </MEAN>
+ <STDV>  -1.06358166E-05 </STDV>
+ <BIAS>   1.79868114     </BIAS>
+ <RMSE>  0.582577348     </RMSE>
+ <CORR>  -1.06708903E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26313 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.31370223     </BIAS>
+ <RMSE>  0.716253459     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.161538437     </MEAN_OBS>
+ <STDV_OBS>  0.909295738     </STDV_OBS>
+ <EXP>
+ <ID>       26406 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>  0.200541899     </MEAN>
+ <STDV>  -1.06373818E-05 </STDV>
+ <BIAS>  0.720253110     </BIAS>
+ <RMSE>  0.674098432     </RMSE>
+ <CORR>  -1.06697071E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26406 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.736072779     </BIAS>
+ <RMSE>  0.586443245     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.471794814     </MEAN_OBS>
+ <STDV_OBS>   2.24948573     </STDV_OBS>
+ <EXP>
+ <ID>       26324 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>  0.534307063     </MEAN>
+ <STDV>  -1.44659556E-19 </STDV>
+ <BIAS>   2.94405437     </BIAS>
+ <RMSE>  0.418280780     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26324 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.84405291     </BIAS>
+ <RMSE>  0.579006374     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.106837600     </MEAN_OBS>
+ <STDV_OBS>   1.03556824     </STDV_OBS>
+ <EXP>
+ <ID>       26403 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>  0.234995306     </MEAN>
+ <STDV>  -1.06358166E-05 </STDV>
+ <BIAS>  0.640151858     </BIAS>
+ <RMSE>  0.410557747     </RMSE>
+ <CORR>  -1.06365769E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26403 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.967149436     </BIAS>
+ <RMSE>  0.363289267     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.603632569     </MEAN_OBS>
+ <STDV_OBS>   1.25570703     </STDV_OBS>
+ <EXP>
+ <ID>       26335 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>  0.459418714     </MEAN>
+ <STDV>  -1.06373827E-05 </STDV>
+ <BIAS>   1.60381687     </BIAS>
+ <RMSE>  0.439719021     </RMSE>
+ <CORR>  -1.10614155E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26335 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.58940268     </BIAS>
+ <RMSE>  0.343090713     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.466666818     </MEAN_OBS>
+ <STDV_OBS>   1.52396202     </STDV_OBS>
+ <EXP>
+ <ID>       26446 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>  0.461580932     </MEAN>
+ <STDV>  -1.44659775E-19 </STDV>
+ <BIAS>   1.52997887     </BIAS>
+ <RMSE>  0.414700240     </RMSE>
+ <CORR>  -1.06372563E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26446 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.68820429     </BIAS>
+ <RMSE>  0.349608451     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.202997848     </MEAN_OBS>
+ <STDV_OBS>  0.939041138     </STDV_OBS>
+ <EXP>
+ <ID>       26238 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         467 </NUM>
+ <MEAN>  0.354984552     </MEAN>
+ <STDV>  -1.06358975E-05 </STDV>
+ <BIAS>   1.04294252     </BIAS>
+ <RMSE>  0.187131673     </RMSE>
+ <CORR>  -1.06365187E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26238 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         467 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.01564538     </BIAS>
+ <RMSE>  0.247961506     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.357478589     </MEAN_OBS>
+ <STDV_OBS>   1.17447782     </STDV_OBS>
+ <EXP>
+ <ID>       26416 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>  0.321784616     </MEAN>
+ <STDV>  -1.06374600E-05 </STDV>
+ <BIAS>   1.33611763     </BIAS>
+ <RMSE>  0.342185438     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26416 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.37988615     </BIAS>
+ <RMSE>  0.371206880     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.174572617     </MEAN_OBS>
+ <STDV_OBS>   1.44271588     </STDV_OBS>
+ <EXP>
+ <ID>       26326 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>  0.499199241     </MEAN>
+ <STDV>  -1.44659775E-19 </STDV>
+ <BIAS>   1.20061421     </BIAS>
+ <RMSE>  0.396887809     </RMSE>
+ <CORR>  -1.06697653E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26326 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.37463105     </BIAS>
+ <RMSE>  0.304410845     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.558547139     </MEAN_OBS>
+ <STDV_OBS>   2.00374269     </STDV_OBS>
+ <EXP>
+ <ID>       26435 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>  0.797061086     </MEAN>
+ <STDV>  -1.06358984E-05 </STDV>
+ <BIAS>   1.26451445     </BIAS>
+ <RMSE>  0.525731444     </RMSE>
+ <CORR>  -1.10207766E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26435 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.70581973     </BIAS>
+ <RMSE>  0.533335984     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.386965781     </MEAN_OBS>
+ <STDV_OBS>   1.12452984     </STDV_OBS>
+ <EXP>
+ <ID>       26318 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>  0.308872670     </MEAN>
+ <STDV>  -1.06374755E-05 </STDV>
+ <BIAS>   1.91890001     </BIAS>
+ <RMSE>  0.223612428     </RMSE>
+ <CORR>  -1.06372563E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26318 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.73138797     </BIAS>
+ <RMSE>  0.331239760     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.127564117     </MEAN_OBS>
+ <STDV_OBS>   1.19106197     </STDV_OBS>
+ <EXP>
+ <ID>       26314 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>  0.406362444     </MEAN>
+ <STDV>  -1.44657617E-19 </STDV>
+ <BIAS>  0.761771142     </BIAS>
+ <RMSE>  0.474203020     </RMSE>
+ <CORR>  -1.06697071E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26314 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.05251420     </BIAS>
+ <RMSE>  0.511540532     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   1.05503237     </MEAN_OBS>
+ <STDV_OBS>   1.89467084     </STDV_OBS>
+ <EXP>
+ <ID>       26436 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         467 </NUM>
+ <MEAN>  0.552579105     </MEAN>
+ <STDV>  -1.06358011E-05 </STDV>
+ <BIAS>   2.88680291     </BIAS>
+ <RMSE>  0.288600534     </RMSE>
+ <CORR>  -1.10178516E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26436 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         467 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   3.13752770     </BIAS>
+ <RMSE>  0.229708463     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.502820015     </MEAN_OBS>
+ <STDV_OBS>   1.47873044     </STDV_OBS>
+ <EXP>
+ <ID>       26339 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         461 </NUM>
+ <MEAN>  0.491569638     </MEAN>
+ <STDV>  -1.06374755E-05 </STDV>
+ <BIAS>   1.75109828     </BIAS>
+ <RMSE>  0.253940791     </RMSE>
+ <CORR>  -1.06697653E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26339 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         461 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.94909024     </BIAS>
+ <RMSE>  0.242474660     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.155769214     </MEAN_OBS>
+ <STDV_OBS>  0.885059893     </STDV_OBS>
+ <EXP>
+ <ID>       26503 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>  0.260647416     </MEAN>
+ <STDV>  -1.44657630E-19 </STDV>
+ <BIAS>   1.29443228     </BIAS>
+ <RMSE>  0.473372608     </RMSE>
+ <CORR>  -1.10614155E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26503 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         468 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.861994922     </BIAS>
+ <RMSE>  0.352408051     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.978741646     </MEAN_OBS>
+ <STDV_OBS>   1.67680812     </STDV_OBS>
+ <EXP>
+ <ID>       26447 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         461 </NUM>
+ <MEAN>  0.529440463     </MEAN>
+ <STDV>  -1.06358166E-05 </STDV>
+ <BIAS>   2.39470625     </BIAS>
+ <RMSE>  0.386506289     </RMSE>
+ <CORR>  -1.06708903E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26447 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         461 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   2.75674272     </BIAS>
+ <RMSE>  0.222748250     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.116355136     </MEAN_OBS>
+ <STDV_OBS>   1.13078046     </STDV_OBS>
+ <EXP>
+ <ID>        6030 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         214 </NUM>
+ <MEAN>  0.339287758     </MEAN>
+ <STDV>  -1.44657630E-19 </STDV>
+ <BIAS>   1.01918697     </BIAS>
+ <RMSE>  0.374073267     </RMSE>
+ <CORR>  -1.10614155E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6030 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         214 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.04330897     </BIAS>
+ <RMSE>  0.383903146     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.196296275     </MEAN_OBS>
+ <STDV_OBS>   1.31830382     </STDV_OBS>
+ <EXP>
+ <ID>        6060 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.278162390     </MEAN>
+ <STDV>  -1.06358166E-05 </STDV>
+ <BIAS>   1.34234071     </BIAS>
+ <RMSE>  0.215628639     </RMSE>
+ <CORR>  -1.06708903E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6060 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.35410786     </BIAS>
+ <RMSE>  0.201809585     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.324285805     </MEAN_OBS>
+ <STDV_OBS>   1.90347254     </STDV_OBS>
+ <EXP>
+ <ID>        6070 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         210 </NUM>
+ <MEAN>  0.477516919     </MEAN>
+ <STDV>  -1.06373818E-05 </STDV>
+ <BIAS>   1.70933127     </BIAS>
+ <RMSE>  0.528035045     </RMSE>
+ <CORR>  -1.06697071E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6070 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         210 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.60034466     </BIAS>
+ <RMSE>  0.540594816     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   0.00000000     </MEAN_OBS>
+ <STDV_OBS>   1.26364493     </STDV_OBS>
+ <EXP>
+ <ID>        6080 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         213 </NUM>
+ <MEAN>  0.283528268     </MEAN>
+ <STDV>  -1.44659556E-19 </STDV>
+ <BIAS>   1.19601202     </BIAS>
+ <RMSE>   0.00000000     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6080 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         213 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.26067519     </BIAS>
+ <RMSE>   0.00000000     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.207042307     </MEAN_OBS>
+ <STDV_OBS>   1.39709091     </STDV_OBS>
+ <EXP>
+ <ID>        6180 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         213 </NUM>
+ <MEAN>  0.319253385     </MEAN>
+ <STDV>  -1.44659775E-19 </STDV>
+ <BIAS>  0.864990115     </BIAS>
+ <RMSE>   1.35485157E-02 </RMSE>
+ <CORR>  -1.06372563E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6180 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         213 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.46587551     </BIAS>
+ <RMSE>  0.105661638     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   8.39160942E-03 </MEAN_OBS>
+ <STDV_OBS>  0.147068858     </STDV_OBS>
+ <EXP>
+ <ID>        6193 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         143 </NUM>
+ <MEAN>   2.79995613E-02 </MEAN>
+ <STDV>  -1.06374600E-05 </STDV>
+ <BIAS>  0.107410818     </BIAS>
+ <RMSE>  0.303762972     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6193 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         143 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.144219592     </BIAS>
+ <RMSE>  0.184780642     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   6.99074268E-02 </MEAN_OBS>
+ <STDV_OBS>  0.912512720     </STDV_OBS>
+ <EXP>
+ <ID>       10015 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.169885084     </MEAN>
+ <STDV>  -1.44657617E-19 </STDV>
+ <BIAS>  0.586751163     </BIAS>
+ <RMSE>  0.738403797     </RMSE>
+ <CORR>  -1.06697071E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10015 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.675347388     </BIAS>
+ <RMSE>  0.799787223     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.124074057     </MEAN_OBS>
+ <STDV_OBS>  0.799381554     </STDV_OBS>
+ <EXP>
+ <ID>       10020 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.199933037     </MEAN>
+ <STDV>  -1.06358011E-05 </STDV>
+ <BIAS>  0.612759590     </BIAS>
+ <RMSE>  0.305833906     </RMSE>
+ <CORR>  -1.10178516E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10020 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.791688621     </BIAS>
+ <RMSE>  0.282140255     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.304166645     </MEAN_OBS>
+ <STDV_OBS>  0.713895738     </STDV_OBS>
+ <EXP>
+ <ID>       10035 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.212922022     </MEAN>
+ <STDV>  -1.06374755E-05 </STDV>
+ <BIAS>  0.852038562     </BIAS>
+ <RMSE>  0.755781412     </RMSE>
+ <CORR>  -1.06697653E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10035 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.12574208     </BIAS>
+ <RMSE>  0.503300309     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.417129546     </MEAN_OBS>
+ <STDV_OBS>  0.910209060     </STDV_OBS>
+ <EXP>
+ <ID>       10055 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.197464749     </MEAN>
+ <STDV>  -1.44657630E-19 </STDV>
+ <BIAS>   1.45710027     </BIAS>
+ <RMSE>  0.581422925     </RMSE>
+ <CORR>  -1.10614155E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10055 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.77669036     </BIAS>
+ <RMSE>  0.267893344     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.309259206     </MEAN_OBS>
+ <STDV_OBS>   1.24276423     </STDV_OBS>
+ <EXP>
+ <ID>       10147 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.196940020     </MEAN>
+ <STDV>  -1.06358166E-05 </STDV>
+ <BIAS>   1.12484932     </BIAS>
+ <RMSE>  0.430680245     </RMSE>
+ <CORR>  -1.06708903E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10147 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.48459184     </BIAS>
+ <RMSE>  0.246369436     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.151851833     </MEAN_OBS>
+ <STDV_OBS>  0.350551069     </STDV_OBS>
+ <EXP>
+ <ID>       10162 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   9.69100893E-02 </MEAN>
+ <STDV>  -1.06373818E-05 </STDV>
+ <BIAS>  0.995391786     </BIAS>
+ <RMSE>  0.229200363     </RMSE>
+ <CORR>  -1.06697071E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10162 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.896154702     </BIAS>
+ <RMSE>  0.400354296     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   8.05555657E-02 </MEAN_OBS>
+ <STDV_OBS>  0.399707258     </STDV_OBS>
+ <EXP>
+ <ID>       10184 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   6.64331689E-02 </MEAN>
+ <STDV>  -1.44659556E-19 </STDV>
+ <BIAS>  0.453464836     </BIAS>
+ <RMSE>  0.179414064     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10184 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.570513487     </BIAS>
+ <RMSE>   9.06902552E-03 </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.445070505     </MEAN_OBS>
+ <STDV_OBS>  0.966853499     </STDV_OBS>
+ <EXP>
+ <ID>       10200 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         213 </NUM>
+ <MEAN>  0.242522299     </MEAN>
+ <STDV>  -1.06358166E-05 </STDV>
+ <BIAS>   1.46565473     </BIAS>
+ <RMSE>  0.487098604     </RMSE>
+ <CORR>  -1.06365769E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10200 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         213 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.40011525     </BIAS>
+ <RMSE>  0.545675337     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.246759281     </MEAN_OBS>
+ <STDV_OBS>  0.309159398     </STDV_OBS>
+ <EXP>
+ <ID>       10271 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   8.09370652E-02 </MEAN>
+ <STDV>  -1.06373827E-05 </STDV>
+ <BIAS>   1.33208811     </BIAS>
+ <RMSE>  -4.30300385E-02 </RMSE>
+ <CORR>  -1.10614155E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10271 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.32122993     </BIAS>
+ <RMSE>   4.94378479E-03 </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.124537051     </MEAN_OBS>
+ <STDV_OBS>  0.437188387     </STDV_OBS>
+ <EXP>
+ <ID>       10338 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.107159175     </MEAN>
+ <STDV>  -1.44659775E-19 </STDV>
+ <BIAS>  0.857512057     </BIAS>
+ <RMSE>   8.41856897E-02 </RMSE>
+ <CORR>  -1.06372563E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10338 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.671916604     </BIAS>
+ <RMSE>  0.430041701     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.161111131     </MEAN_OBS>
+ <STDV_OBS>   2.11623955     </STDV_OBS>
+ <EXP>
+ <ID>       10361 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.290558755     </MEAN>
+ <STDV>  -1.06358975E-05 </STDV>
+ <BIAS>   2.05455613     </BIAS>
+ <RMSE>   4.05374467E-02 </RMSE>
+ <CORR>  -1.06365187E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10361 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   2.09497952     </BIAS>
+ <RMSE>  0.244351193     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.270370424     </MEAN_OBS>
+ <STDV_OBS>   1.99733794     </STDV_OBS>
+ <EXP>
+ <ID>       10393 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.345621407     </MEAN>
+ <STDV>  -1.06374600E-05 </STDV>
+ <BIAS>  0.988119423     </BIAS>
+ <RMSE>  0.419814825     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10393 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.70572388     </BIAS>
+ <RMSE>  0.519337296     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.206944451     </MEAN_OBS>
+ <STDV_OBS>   1.97248876     </STDV_OBS>
+ <EXP>
+ <ID>       10400 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.373847395     </MEAN>
+ <STDV>  -1.44659775E-19 </STDV>
+ <BIAS>   1.39613152     </BIAS>
+ <RMSE>   2.01993231E-02 </RMSE>
+ <CORR>  -1.06697653E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10400 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   2.17931437     </BIAS>
+ <RMSE>  -7.69925443E-03 </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.486573905     </MEAN_OBS>
+ <STDV_OBS>   1.26821470     </STDV_OBS>
+ <EXP>
+ <ID>       10046 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.304678559     </MEAN>
+ <STDV>  -1.06374755E-05 </STDV>
+ <BIAS>   1.18056965     </BIAS>
+ <RMSE>  0.595379353     </RMSE>
+ <CORR>  -1.06372563E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10046 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.28745365     </BIAS>
+ <RMSE>  0.562708855     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   4.39814776E-02 </MEAN_OBS>
+ <STDV_OBS>  0.692639649     </STDV_OBS>
+ <EXP>
+ <ID>       10091 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   9.89450589E-02 </MEAN>
+ <STDV>  -1.44657617E-19 </STDV>
+ <BIAS>   1.05950189     </BIAS>
+ <RMSE>   5.99872954E-02 </RMSE>
+ <CORR>  -1.06697071E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10091 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.706574321     </BIAS>
+ <RMSE>  0.118859820     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.122685179     </MEAN_OBS>
+ <STDV_OBS>   1.78988278     </STDV_OBS>
+ <EXP>
+ <ID>       10113 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.371211737     </MEAN>
+ <STDV>  -1.06358011E-05 </STDV>
+ <BIAS>   1.22106564     </BIAS>
+ <RMSE>  0.190240577     </RMSE>
+ <CORR>  -1.10178516E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10113 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.77626860     </BIAS>
+ <RMSE>  0.128889754     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.490740687     </MEAN_OBS>
+ <STDV_OBS>   1.69506180     </STDV_OBS>
+ <EXP>
+ <ID>       10131 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.431979895     </MEAN>
+ <STDV>  -1.06374755E-05 </STDV>
+ <BIAS>   1.07762635     </BIAS>
+ <RMSE>  0.775680959     </RMSE>
+ <CORR>  -1.06697653E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10131 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.14859807     </BIAS>
+ <RMSE>  0.752092779     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.162962973     </MEAN_OBS>
+ <STDV_OBS>  0.551717341     </STDV_OBS>
+ <EXP>
+ <ID>       10170 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.102149703     </MEAN>
+ <STDV>  -1.44657630E-19 </STDV>
+ <BIAS>  0.505392790     </BIAS>
+ <RMSE>  0.434893608     </RMSE>
+ <CORR>  -1.10614155E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10170 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.655762374     </BIAS>
+ <RMSE>  0.301377624     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   2.22222190E-02 </MEAN_OBS>
+ <STDV_OBS>  0.569698334     </STDV_OBS>
+ <EXP>
+ <ID>       10253 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.147510976     </MEAN>
+ <STDV>  -1.06358166E-05 </STDV>
+ <BIAS>  0.404982597     </BIAS>
+ <RMSE>   3.68723609E-02 </RMSE>
+ <CORR>  -1.06708903E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10253 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.573809803     </BIAS>
+ <RMSE>   4.54471335E-02 </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   5.23148105E-02 </MEAN_OBS>
+ <STDV_OBS>  0.476944834     </STDV_OBS>
+ <EXP>
+ <ID>       10264 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.130172312     </MEAN>
+ <STDV>  -1.06373818E-05 </STDV>
+ <BIAS>   1.06448030     </BIAS>
+ <RMSE>  0.105730891     </RMSE>
+ <CORR>  -1.06697071E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10264 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.407010913     </BIAS>
+ <RMSE>  0.531285524     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.193055555     </MEAN_OBS>
+ <STDV_OBS>   1.03871167     </STDV_OBS>
+ <EXP>
+ <ID>       10268 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.198432088     </MEAN>
+ <STDV>  -1.44659556E-19 </STDV>
+ <BIAS>   1.09341300     </BIAS>
+ <RMSE>  0.173504308     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10268 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.13743889     </BIAS>
+ <RMSE>  0.224797353     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.147222236     </MEAN_OBS>
+ <STDV_OBS>  0.697649658     </STDV_OBS>
+ <EXP>
+ <ID>       10291 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.165631309     </MEAN>
+ <STDV>  -1.06358166E-05 </STDV>
+ <BIAS>  0.853705823     </BIAS>
+ <RMSE>  0.158480927     </RMSE>
+ <CORR>  -1.06365769E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10291 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.724197984     </BIAS>
+ <RMSE>  0.295705944     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.152777776     </MEAN_OBS>
+ <STDV_OBS>  0.556784511     </STDV_OBS>
+ <EXP>
+ <ID>       10315 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.133761987     </MEAN>
+ <STDV>  -1.06373827E-05 </STDV>
+ <BIAS>  0.648892522     </BIAS>
+ <RMSE>  0.445580900     </RMSE>
+ <CORR>  -1.10614155E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10315 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.508863747     </BIAS>
+ <RMSE>  0.548285484     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.287962973     </MEAN_OBS>
+ <STDV_OBS>   1.52618051     </STDV_OBS>
+ <EXP>
+ <ID>       10379 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.285907179     </MEAN>
+ <STDV>  -1.44659775E-19 </STDV>
+ <BIAS>   1.15438259     </BIAS>
+ <RMSE>  0.270111948     </RMSE>
+ <CORR>  -1.06372563E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10379 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.39079022     </BIAS>
+ <RMSE>  0.475158602     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.191079840     </MEAN_OBS>
+ <STDV_OBS>   1.25549686     </STDV_OBS>
+ <EXP>
+ <ID>       10384 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         213 </NUM>
+ <MEAN>  0.218855664     </MEAN>
+ <STDV>  -1.06358975E-05 </STDV>
+ <BIAS>   1.09601200     </BIAS>
+ <RMSE>  0.332058400     </RMSE>
+ <CORR>  -1.06365187E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10384 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         213 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.30348277     </BIAS>
+ <RMSE>  0.189157158     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.284722179     </MEAN_OBS>
+ <STDV_OBS>  0.548864782     </STDV_OBS>
+ <EXP>
+ <ID>       10410 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.142912120     </MEAN>
+ <STDV>  -1.06374600E-05 </STDV>
+ <BIAS>  0.897442281     </BIAS>
+ <RMSE>  0.219837278     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10410 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.896616280     </BIAS>
+ <RMSE>  0.215743184     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.224537060     </MEAN_OBS>
+ <STDV_OBS>  0.619263649     </STDV_OBS>
+ <EXP>
+ <ID>       10430 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.124565370     </MEAN>
+ <STDV>  -1.44659775E-19 </STDV>
+ <BIAS>  0.911788106     </BIAS>
+ <RMSE>   5.20060845E-02 </RMSE>
+ <CORR>  -1.06697653E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10430 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.03017783     </BIAS>
+ <RMSE>  -2.74995109E-03 </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.449999988     </MEAN_OBS>
+ <STDV_OBS>   1.31909263     </STDV_OBS>
+ <EXP>
+ <ID>       10453 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.328074783     </MEAN>
+ <STDV>  -1.06358984E-05 </STDV>
+ <BIAS>   1.24806106     </BIAS>
+ <RMSE>  0.479916155     </RMSE>
+ <CORR>  -1.10207766E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10453 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.37540507     </BIAS>
+ <RMSE>  0.409117550     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.295833319     </MEAN_OBS>
+ <STDV_OBS>   1.42367959     </STDV_OBS>
+ <EXP>
+ <ID>       10496 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.224844545     </MEAN>
+ <STDV>  -1.06374755E-05 </STDV>
+ <BIAS>   1.58239067     </BIAS>
+ <RMSE>  0.319741040     </RMSE>
+ <CORR>  -1.06372563E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10496 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.07039452     </BIAS>
+ <RMSE>  0.770531178     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   8.33333582E-02 </MEAN_OBS>
+ <STDV_OBS>  0.841151178     </STDV_OBS>
+ <EXP>
+ <ID>       10022 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.195349380     </MEAN>
+ <STDV>  -1.44657617E-19 </STDV>
+ <BIAS>  0.477127135     </BIAS>
+ <RMSE>  0.647655606     </RMSE>
+ <CORR>  -1.06697071E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10022 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.601382494     </BIAS>
+ <RMSE>  0.823575139     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.331481397     </MEAN_OBS>
+ <STDV_OBS>  0.889061391     </STDV_OBS>
+ <EXP>
+ <ID>       10028 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.192274362     </MEAN>
+ <STDV>  -1.06358011E-05 </STDV>
+ <BIAS>  0.914935529     </BIAS>
+ <RMSE>  0.642524600     </RMSE>
+ <CORR>  -1.10178516E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10028 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.841898382     </BIAS>
+ <RMSE>  0.704922140     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.318396151     </MEAN_OBS>
+ <STDV_OBS>  0.337079793     </STDV_OBS>
+ <EXP>
+ <ID>       10042 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         212 </NUM>
+ <MEAN>  0.106463596     </MEAN>
+ <STDV>  -1.06374755E-05 </STDV>
+ <BIAS>  0.959928095     </BIAS>
+ <RMSE>  0.199992374     </RMSE>
+ <CORR>  -1.06697653E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10042 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         212 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.934226871     </BIAS>
+ <RMSE>  0.220431134     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   8.05555508E-02 </MEAN_OBS>
+ <STDV_OBS>  0.559294224     </STDV_OBS>
+ <EXP>
+ <ID>       10093 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   6.82960823E-02 </MEAN>
+ <STDV>  -1.44657630E-19 </STDV>
+ <BIAS>  0.528538644     </BIAS>
+ <RMSE>  0.436092556     </RMSE>
+ <CORR>  -1.10614155E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10093 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.722896278     </BIAS>
+ <RMSE>   2.50037219E-02 </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   9.39814821E-02 </MEAN_OBS>
+ <STDV_OBS>  0.217023149     </STDV_OBS>
+ <EXP>
+ <ID>       10097 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   5.30647635E-02 </MEAN>
+ <STDV>  -1.06358166E-05 </STDV>
+ <BIAS>  0.371258378     </BIAS>
+ <RMSE>  0.359192014     </RMSE>
+ <CORR>  -1.06708903E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10097 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.365564495     </BIAS>
+ <RMSE>  0.372328848     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.570833325     </MEAN_OBS>
+ <STDV_OBS>   1.79520500     </STDV_OBS>
+ <EXP>
+ <ID>       10129 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.418212444     </MEAN>
+ <STDV>  -1.06373818E-05 </STDV>
+ <BIAS>   1.57934952     </BIAS>
+ <RMSE>  0.525942743     </RMSE>
+ <CORR>  -1.06697071E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10129 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.38430262     </BIAS>
+ <RMSE>  0.683273017     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.410648078     </MEAN_OBS>
+ <STDV_OBS>   1.34915352     </STDV_OBS>
+ <EXP>
+ <ID>       10130 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.330213726     </MEAN>
+ <STDV>  -1.44659556E-19 </STDV>
+ <BIAS>  0.899351895     </BIAS>
+ <RMSE>  0.826528549     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10130 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.15360284     </BIAS>
+ <RMSE>  0.701488554     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.215887845     </MEAN_OBS>
+ <STDV_OBS>   1.81860840     </STDV_OBS>
+ <EXP>
+ <ID>       10139 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         214 </NUM>
+ <MEAN>  0.360944331     </MEAN>
+ <STDV>  -1.06358166E-05 </STDV>
+ <BIAS>   1.59059811     </BIAS>
+ <RMSE>  0.257622033     </RMSE>
+ <CORR>  -1.06365769E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10139 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         214 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.77753544     </BIAS>
+ <RMSE>  0.233801425     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.806018651     </MEAN_OBS>
+ <STDV_OBS>   1.48408222     </STDV_OBS>
+ <EXP>
+ <ID>       10142 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.336203575     </MEAN>
+ <STDV>  -1.06373827E-05 </STDV>
+ <BIAS>   2.40439057     </BIAS>
+ <RMSE>  0.643689930     </RMSE>
+ <CORR>  -1.10614155E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10142 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   2.55699682     </BIAS>
+ <RMSE>  0.581422448     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.488888711     </MEAN_OBS>
+ <STDV_OBS>   1.59737909     </STDV_OBS>
+ <EXP>
+ <ID>       10146 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.292091489     </MEAN>
+ <STDV>  -1.44659775E-19 </STDV>
+ <BIAS>   1.55390525     </BIAS>
+ <RMSE>  0.574251771     </RMSE>
+ <CORR>  -1.06372563E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10146 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.37115550     </BIAS>
+ <RMSE>  0.620350897     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.545833230     </MEAN_OBS>
+ <STDV_OBS>  0.786336005     </STDV_OBS>
+ <EXP>
+ <ID>       10150 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.207826957     </MEAN>
+ <STDV>  -1.06358975E-05 </STDV>
+ <BIAS>   1.41564131     </BIAS>
+ <RMSE>  0.437144309     </RMSE>
+ <CORR>  -1.06365187E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10150 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.39111066     </BIAS>
+ <RMSE>  0.467988253     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.127777785     </MEAN_OBS>
+ <STDV_OBS>   1.09345686     </STDV_OBS>
+ <EXP>
+ <ID>       10152 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.214979172     </MEAN>
+ <STDV>  -1.06374600E-05 </STDV>
+ <BIAS>   1.33312333     </BIAS>
+ <RMSE>  0.200000793     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10152 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.11388791     </BIAS>
+ <RMSE>  0.224067152     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   8.33333433E-02 </MEAN_OBS>
+ <STDV_OBS>  0.193838686     </STDV_OBS>
+ <EXP>
+ <ID>       10156 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   5.74818924E-02 </MEAN>
+ <STDV>  -1.44659775E-19 </STDV>
+ <BIAS>  0.385776490     </BIAS>
+ <RMSE>  0.471203685     </RMSE>
+ <CORR>  -1.06697653E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10156 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.220537230     </BIAS>
+ <RMSE>  0.621279657     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.189047605     </MEAN_OBS>
+ <STDV_OBS>  0.978984952     </STDV_OBS>
+ <EXP>
+ <ID>       10161 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         210 </NUM>
+ <MEAN>  0.222330943     </MEAN>
+ <STDV>  -1.06358984E-05 </STDV>
+ <BIAS>  0.746910810     </BIAS>
+ <RMSE>  0.144886449     </RMSE>
+ <CORR>  -1.10207766E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10161 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         210 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.08808911     </BIAS>
+ <RMSE>  0.115813516     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.165740713     </MEAN_OBS>
+ <STDV_OBS>   2.47818708     </STDV_OBS>
+ <EXP>
+ <ID>       10168 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.321351498     </MEAN>
+ <STDV>  -1.06374755E-05 </STDV>
+ <BIAS>   1.14223099     </BIAS>
+ <RMSE>  0.576186657     </RMSE>
+ <CORR>  -1.06372563E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10168 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   2.06912470     </BIAS>
+ <RMSE>  0.603391111     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.169444457     </MEAN_OBS>
+ <STDV_OBS>  0.702230155     </STDV_OBS>
+ <EXP>
+ <ID>       10180 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.113593370     </MEAN>
+ <STDV>  -1.44657617E-19 </STDV>
+ <BIAS>  0.867456853     </BIAS>
+ <RMSE>  0.281591803     </RMSE>
+ <CORR>  -1.06697071E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10180 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.02523291     </BIAS>
+ <RMSE>  0.201931775     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.262500018     </MEAN_OBS>
+ <STDV_OBS>  0.654338002     </STDV_OBS>
+ <EXP>
+ <ID>       10193 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.138206273     </MEAN>
+ <STDV>  -1.06358011E-05 </STDV>
+ <BIAS>   1.22702062     </BIAS>
+ <RMSE>  0.497106552     </RMSE>
+ <CORR>  -1.10178516E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10193 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.830773175     </BIAS>
+ <RMSE>  0.712995529     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.688888967     </MEAN_OBS>
+ <STDV_OBS>   1.20182562     </STDV_OBS>
+ <EXP>
+ <ID>       10210 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.291133493     </MEAN>
+ <STDV>  -1.06374755E-05 </STDV>
+ <BIAS>   2.53385210     </BIAS>
+ <RMSE>  0.570347369     </RMSE>
+ <CORR>  -1.06697653E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10210 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   2.67876768     </BIAS>
+ <RMSE>  0.509476483     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.181018516     </MEAN_OBS>
+ <STDV_OBS>   1.81199372     </STDV_OBS>
+ <EXP>
+ <ID>       10235 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.256081015     </MEAN>
+ <STDV>  -1.44657630E-19 </STDV>
+ <BIAS>  0.797613442     </BIAS>
+ <RMSE>  0.494135410     </RMSE>
+ <CORR>  -1.10614155E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10235 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.26667094     </BIAS>
+ <RMSE>  0.757444620     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.136714965     </MEAN_OBS>
+ <STDV_OBS>  0.500318587     </STDV_OBS>
+ <EXP>
+ <ID>       10249 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         207 </NUM>
+ <MEAN>  0.122886539     </MEAN>
+ <STDV>  -1.06358166E-05 </STDV>
+ <BIAS>  0.703299344     </BIAS>
+ <RMSE>  0.285378158     </RMSE>
+ <CORR>  -1.06708903E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10249 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         207 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.680748224     </BIAS>
+ <RMSE>  0.369975597     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   5.27777746E-02 </MEAN_OBS>
+ <STDV_OBS>  0.588050723     </STDV_OBS>
+ <EXP>
+ <ID>       10261 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   9.42742974E-02 </MEAN>
+ <STDV>  -1.06373818E-05 </STDV>
+ <BIAS>  0.316152960     </BIAS>
+ <RMSE>   3.69230285E-02 </RMSE>
+ <CORR>  -1.06697071E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10261 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.614712834     </BIAS>
+ <RMSE>   5.89389279E-02 </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.101851851     </MEAN_OBS>
+ <STDV_OBS>  0.488510609     </STDV_OBS>
+ <EXP>
+ <ID>       10267 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.104546413     </MEAN>
+ <STDV>  -1.44659556E-19 </STDV>
+ <BIAS>  0.958613515     </BIAS>
+ <RMSE>  -8.86928476E-03 </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10267 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.777990758     </BIAS>
+ <RMSE>  -2.03073323E-02 </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.128240734     </MEAN_OBS>
+ <STDV_OBS>   1.34843671     </STDV_OBS>
+ <EXP>
+ <ID>       10281 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.220531479     </MEAN>
+ <STDV>  -1.06358166E-05 </STDV>
+ <BIAS>   1.56447339     </BIAS>
+ <RMSE>  0.330668867     </RMSE>
+ <CORR>  -1.06365769E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10281 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.22846711     </BIAS>
+ <RMSE>  0.416394889     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.213888898     </MEAN_OBS>
+ <STDV_OBS>  0.694894135     </STDV_OBS>
+ <EXP>
+ <ID>       10282 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.144621775     </MEAN>
+ <STDV>  -1.06373827E-05 </STDV>
+ <BIAS>  0.985125065     </BIAS>
+ <RMSE>  0.112707466     </RMSE>
+ <CORR>  -1.10614155E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10282 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.900681674     </BIAS>
+ <RMSE>  0.197171941     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   9.95122120E-02 </MEAN_OBS>
+ <STDV_OBS>   1.03662491     </STDV_OBS>
+ <EXP>
+ <ID>       10289 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         205 </NUM>
+ <MEAN>  0.198327899     </MEAN>
+ <STDV>  -1.44659775E-19 </STDV>
+ <BIAS>   1.13303602     </BIAS>
+ <RMSE>  0.443186998     </RMSE>
+ <CORR>  -1.06372563E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10289 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         205 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.984165311     </BIAS>
+ <RMSE>  0.326035827     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.185046658     </MEAN_OBS>
+ <STDV_OBS>  0.671888947     </STDV_OBS>
+ <EXP>
+ <ID>       10309 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         214 </NUM>
+ <MEAN>  0.170766130     </MEAN>
+ <STDV>  -1.06358975E-05 </STDV>
+ <BIAS>  0.531028569     </BIAS>
+ <RMSE>  0.508624077     </RMSE>
+ <CORR>  -1.06365187E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10309 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         214 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.469335347     </BIAS>
+ <RMSE>  0.719990134     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.336574018     </MEAN_OBS>
+ <STDV_OBS>  0.338061273     </STDV_OBS>
+ <EXP>
+ <ID>       10312 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   9.36410353E-02 </MEAN>
+ <STDV>  -1.06374600E-05 </STDV>
+ <BIAS>   1.62484610     </BIAS>
+ <RMSE>  0.278941214     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10312 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.66282690     </BIAS>
+ <RMSE>  0.185350552     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.116666675     </MEAN_OBS>
+ <STDV_OBS>  0.533581614     </STDV_OBS>
+ <EXP>
+ <ID>       10321 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.135913834     </MEAN>
+ <STDV>  -1.44659775E-19 </STDV>
+ <BIAS>  0.372096211     </BIAS>
+ <RMSE>  0.777148128     </RMSE>
+ <CORR>  -1.06697653E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10321 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.308264077     </BIAS>
+ <RMSE>  0.815303564     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.465740800     </MEAN_OBS>
+ <STDV_OBS>  0.827507555     </STDV_OBS>
+ <EXP>
+ <ID>       10325 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.217204154     </MEAN>
+ <STDV>  -1.06358984E-05 </STDV>
+ <BIAS>   2.21011519     </BIAS>
+ <RMSE>   1.65019520E-02 </RMSE>
+ <CORR>  -1.10207766E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10325 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   2.23613262     </BIAS>
+ <RMSE>   3.90681960E-02 </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.174999982     </MEAN_OBS>
+ <STDV_OBS>  0.388261318     </STDV_OBS>
+ <EXP>
+ <ID>       10348 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   8.48931447E-02 </MEAN>
+ <STDV>  -1.06374755E-05 </STDV>
+ <BIAS>  0.828425884     </BIAS>
+ <RMSE>  0.475289285     </RMSE>
+ <CORR>  -1.06372563E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10348 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.557346046     </BIAS>
+ <RMSE>  0.639680922     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.123611122     </MEAN_OBS>
+ <STDV_OBS>   1.33217216     </STDV_OBS>
+ <EXP>
+ <ID>       10356 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.207395270     </MEAN>
+ <STDV>  -1.44657617E-19 </STDV>
+ <BIAS>  0.691037953     </BIAS>
+ <RMSE>  0.344222456     </RMSE>
+ <CORR>  -1.06697071E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10356 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.31647158     </BIAS>
+ <RMSE>  0.191342831     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   7.03703761E-02 </MEAN_OBS>
+ <STDV_OBS>  0.219088197     </STDV_OBS>
+ <EXP>
+ <ID>       10359 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   5.45517020E-02 </MEAN>
+ <STDV>  -1.06358011E-05 </STDV>
+ <BIAS>  0.579933763     </BIAS>
+ <RMSE>  0.590098798     </RMSE>
+ <CORR>  -1.10178516E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10359 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.375361115     </BIAS>
+ <RMSE>   8.84965882E-02 </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.140740737     </MEAN_OBS>
+ <STDV_OBS>  0.738724589     </STDV_OBS>
+ <EXP>
+ <ID>       10365 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.143572405     </MEAN>
+ <STDV>  -1.06374755E-05 </STDV>
+ <BIAS>  0.556549430     </BIAS>
+ <RMSE>  0.338597119     </RMSE>
+ <CORR>  -1.06697653E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10365 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.759485781     </BIAS>
+ <RMSE>  0.296206474     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.123148158     </MEAN_OBS>
+ <STDV_OBS>   1.23088622     </STDV_OBS>
+ <EXP>
+ <ID>       10368 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.155314326     </MEAN>
+ <STDV>  -1.44657630E-19 </STDV>
+ <BIAS>  0.512604058     </BIAS>
+ <RMSE>  0.114913225     </RMSE>
+ <CORR>  -1.10614155E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10368 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.22238338     </BIAS>
+ <RMSE>  0.198622525     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.105555564     </MEAN_OBS>
+ <STDV_OBS>  0.814421594     </STDV_OBS>
+ <EXP>
+ <ID>       10376 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.173150286     </MEAN>
+ <STDV>  -1.06358166E-05 </STDV>
+ <BIAS>  0.783483267     </BIAS>
+ <RMSE>  0.185863346     </RMSE>
+ <CORR>  -1.06708903E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10376 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.795516849     </BIAS>
+ <RMSE>  0.331464052     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.283333331     </MEAN_OBS>
+ <STDV_OBS>  0.921808422     </STDV_OBS>
+ <EXP>
+ <ID>       10385 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.210960075     </MEAN>
+ <STDV>  -1.06373818E-05 </STDV>
+ <BIAS>   1.48281431     </BIAS>
+ <RMSE>  0.150985032     </RMSE>
+ <CORR>  -1.06697071E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10385 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.46691728     </BIAS>
+ <RMSE>  0.133138597     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.132870361     </MEAN_OBS>
+ <STDV_OBS>  0.892247140     </STDV_OBS>
+ <EXP>
+ <ID>       10396 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.172060162     </MEAN>
+ <STDV>  -1.44659556E-19 </STDV>
+ <BIAS>   1.22088039     </BIAS>
+ <RMSE>  0.212468162     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10396 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.911784708     </BIAS>
+ <RMSE>  0.318302810     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.274626851     </MEAN_OBS>
+ <STDV_OBS>  0.592707157     </STDV_OBS>
+ <EXP>
+ <ID>       10424 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         201 </NUM>
+ <MEAN>  0.163057283     </MEAN>
+ <STDV>  -1.06358166E-05 </STDV>
+ <BIAS>  0.926590621     </BIAS>
+ <RMSE>  0.369558156     </RMSE>
+ <CORR>  -1.06365769E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10424 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         201 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.817421854     </BIAS>
+ <RMSE>  0.539270163     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.114351846     </MEAN_OBS>
+ <STDV_OBS>   1.35728431     </STDV_OBS>
+ <EXP>
+ <ID>       10433 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.223339438     </MEAN>
+ <STDV>  -1.06373827E-05 </STDV>
+ <BIAS>  0.388854235     </BIAS>
+ <RMSE>  0.384231478     </RMSE>
+ <CORR>  -1.10614155E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10433 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.31632590     </BIAS>
+ <RMSE>  0.237532407     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.174537018     </MEAN_OBS>
+ <STDV_OBS>  0.479728729     </STDV_OBS>
+ <EXP>
+ <ID>       10435 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.110388003     </MEAN>
+ <STDV>  -1.44659775E-19 </STDV>
+ <BIAS>   1.16805160     </BIAS>
+ <RMSE>  0.153021872     </RMSE>
+ <CORR>  -1.06372563E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10435 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.604449451     </BIAS>
+ <RMSE>  0.380497843     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>   5.55555634E-02 </MEAN_OBS>
+ <STDV_OBS>  0.615816057     </STDV_OBS>
+ <EXP>
+ <ID>       10442 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.104021639     </MEAN>
+ <STDV>  -1.06358975E-05 </STDV>
+ <BIAS>  0.272493213     </BIAS>
+ <RMSE>  0.122088611     </RMSE>
+ <CORR>  -1.06365187E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10442 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.660956740     </BIAS>
+ <RMSE>   2.36695204E-02 </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.183333322     </MEAN_OBS>
+ <STDV_OBS>  0.776729345     </STDV_OBS>
+ <EXP>
+ <ID>       10444 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.156502977     </MEAN>
+ <STDV>  -1.06374600E-05 </STDV>
+ <BIAS>  0.893631995     </BIAS>
+ <RMSE>  0.210482225     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10444 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.664453804     </BIAS>
+ <RMSE>  0.630966306     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.140277773     </MEAN_OBS>
+ <STDV_OBS>  0.962837279     </STDV_OBS>
+ <EXP>
+ <ID>       10452 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.180008665     </MEAN>
+ <STDV>  -1.44659775E-19 </STDV>
+ <BIAS>   1.24728107     </BIAS>
+ <RMSE>  0.317468554     </RMSE>
+ <CORR>  -1.06697653E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10452 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.933743060     </BIAS>
+ <RMSE>  0.262190968     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.156944394     </MEAN_OBS>
+ <STDV_OBS>   1.32094538     </STDV_OBS>
+ <EXP>
+ <ID>       10454 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.275562286     </MEAN>
+ <STDV>  -1.06358984E-05 </STDV>
+ <BIAS>   1.24656081     </BIAS>
+ <RMSE>  0.314662129     </RMSE>
+ <CORR>  -1.10207766E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10454 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.24437511     </BIAS>
+ <RMSE>  0.353858560     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.164351851     </MEAN_OBS>
+ <STDV_OBS>  0.290316671     </STDV_OBS>
+ <EXP>
+ <ID>       10458 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   6.27352148E-02 </MEAN>
+ <STDV>  -1.06374755E-05 </STDV>
+ <BIAS>  0.978880942     </BIAS>
+ <RMSE>   3.27078216E-02 </RMSE>
+ <CORR>  -1.06372563E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10458 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.756742477     </BIAS>
+ <RMSE>   8.94697085E-02 </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.112500012     </MEAN_OBS>
+ <STDV_OBS>  0.820330858     </STDV_OBS>
+ <EXP>
+ <ID>       10474 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>  0.125298157     </MEAN>
+ <STDV>  -1.44657617E-19 </STDV>
+ <BIAS>  0.628317475     </BIAS>
+ <RMSE>  0.237746045     </RMSE>
+ <CORR>  -1.06697071E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10474 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.577434540     </BIAS>
+ <RMSE>  0.713027239     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.100000001     </MEAN_OBS>
+ <STDV_OBS>  0.424489319     </STDV_OBS>
+ <EXP>
+ <ID>       10490 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   9.52963755E-02 </MEAN>
+ <STDV>  -1.06358011E-05 </STDV>
+ <BIAS>  0.686097026     </BIAS>
+ <RMSE>  0.373882055     </RMSE>
+ <CORR>  -1.10178516E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       10490 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         216 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>  0.583594382     </BIAS>
+ <RMSE>  0.253827780     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.253004223     </MEAN_OBS>
+ <STDV_OBS>   1.15598619     </STDV_OBS>
+ <EXP>
+ <ID>        7010 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         466 </NUM>
+ <MEAN>  0.185473695     </MEAN>
+ <STDV>  -1.44659556E-19 </STDV>
+ <BIAS>   1.28651202     </BIAS>
+ <RMSE>  0.369199008     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        7010 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         466 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.27907133     </BIAS>
+ <RMSE>  0.385639220     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.271306127     </MEAN_OBS>
+ <STDV_OBS>   1.24557960     </STDV_OBS>
+ <EXP>
+ <ID>       26551 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         467 </NUM>
+ <MEAN>  0.385868162     </MEAN>
+ <STDV>  -1.06374600E-05 </STDV>
+ <BIAS>   1.84453261     </BIAS>
+ <RMSE>  0.149213910     </RMSE>
+ <CORR>  -1.10661740E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>       26551 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         467 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.44942665     </BIAS>
+ <RMSE>  0.201649785     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.235087737     </MEAN_OBS>
+ <STDV_OBS>   1.34432900     </STDV_OBS>
+ <EXP>
+ <ID>        6069 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         114 </NUM>
+ <MEAN>  0.254072100     </MEAN>
+ <STDV>  -1.44659775E-19 </STDV>
+ <BIAS>   1.17811692     </BIAS>
+ <RMSE>  0.311144382     </RMSE>
+ <CORR>  -1.06697653E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6069 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         114 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.30017257     </BIAS>
+ <RMSE>  0.285168350     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+ <STATION>
+ <MEAN_OBS>  0.357291698     </MEAN_OBS>
+ <STDV_OBS>  0.987275839     </STDV_OBS>
+ <EXP>
+ <ID>        6154 </ID>
+ <NAME>rednmc02</NAME>
+ <NUM>         192 </NUM>
+ <MEAN>  0.246999413     </MEAN>
+ <STDV>  -1.44657630E-19 </STDV>
+ <BIAS>   1.25692213     </BIAS>
+ <RMSE>  0.596027315     </RMSE>
+ <CORR>  -1.10614155E-05 </CORR>
+ </EXP>
+ <EXP>
+ <ID>        6154 </ID>
+ <NAME>rednmc001</NAME>
+ <NUM>         192 </NUM>
+ <MEAN>   3.21920296E-41 </MEAN>
+ <STDV>   3.21920296E-41 </STDV>
+ <BIAS>   1.08780563     </BIAS>
+ <RMSE>  0.702505946     </RMSE>
+ <CORR>   3.21920296E-41 </CORR>
+ </EXP>
+ </STATION>
+</STAT>
